@@ -1,0 +1,8 @@
+Test failed: expect(received).toBeCloseTo(expected, precision)
+
+Expected: 52
+Received: 33.97
+
+Expected precision:    2
+Expected difference: < 0.005
+Received difference:   18.03

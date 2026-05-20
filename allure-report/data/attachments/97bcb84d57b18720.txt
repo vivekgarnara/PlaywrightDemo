@@ -1,0 +1,2 @@
+Logging in with username: standard_user and password: secret_sauce
+Login successful, navigated to inventory page.

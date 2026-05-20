@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"The test verifies the checkout flow of the SauceDemo application, including login, product sorting, adding items to cart, and completing the checkout process.","6606","check out flow test","chromium","2026-03-12","passed","2026-03-12","demo test","demo.spec.js","",""

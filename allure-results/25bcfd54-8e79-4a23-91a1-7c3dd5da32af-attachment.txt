@@ -1,0 +1,7 @@
+Logging in with username: standard_user and password: secret_sauce
+Login successful, navigated to inventory page.
+Actual Prices: [ 7.99, 9.99, 15.99, 15.99, 29.99, 49.99 ]
+Expected Sorted: [ 7.99, 9.99, 15.99, 15.99, 29.99, 49.99 ]
+Expected: 3, Actual: 3
+Calculated Total: 33.97
+Displayed Total: 33.97
